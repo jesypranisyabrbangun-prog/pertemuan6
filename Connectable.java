@@ -1,0 +1,4 @@
+interface Connectable {
+    void connectWifi();
+}
+
